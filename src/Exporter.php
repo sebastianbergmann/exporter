@@ -154,18 +154,25 @@ final readonly class Exporter
         }
 
         if (is_object($value)) {
+            $properties = '';
+
+            if ($this->countProperties($value) > 0) {
+                $properties = '...';
+            }
+
             return sprintf(
                 '%s Object (%s)',
                 $value::class,
-                $this->countProperties($value) > 0 ? '...' : '',
+                $properties,
             );
         }
 
         if (is_array($value)) {
-            return sprintf(
-                '[%s]',
-                count($value) > 0 ? '...' : '',
-            );
+            if (count($value) > 0) {
+                return '[...]';
+            }
+
+            return '[]';
         }
 
         return $this->export($value);
@@ -339,7 +346,11 @@ final readonly class Exporter
         }
 
         if (is_bool($value)) {
-            return $value ? 'true' : 'false';
+            if ($value) {
+                return 'true';
+            }
+
+            return 'false';
         }
 
         if (is_float($value)) {
