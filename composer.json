@@ -32,19 +32,20 @@
     },
     "config": {
         "platform": {
-            "php": "8.4.1"
+            "php": "8.5.12"
         },
         "optimize-autoloader": true,
         "sort-packages": true
     },
+    "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "php": ">=8.4",
+        "php": ">=8.5.12",
         "ext-mbstring": "*",
-        "sebastian/recursion-context": "^8.0.1"
+        "sebastian/recursion-context": "^9.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "^13.5.7"
+        "phpunit/phpunit": "^14.0"
     },
     "autoload": {
         "classmap": [
@@ -58,7 +59,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "8.3-dev"
+            "dev-main": "9.0-dev"
         }
     }
 }
