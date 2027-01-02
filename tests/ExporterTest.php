@@ -485,7 +485,7 @@ EOF;
     {
         $this->assertSame(
             $expected,
-            $this->trimNewline((new Exporter(0, $maxLengthForStrings))->shortenedExport($value)),
+            $this->trimNewline(new Exporter(0, $maxLengthForStrings)->shortenedExport($value)),
         );
 
         $this->assertSame(
@@ -564,7 +564,7 @@ EOF;
     #[DataProvider('shortenedRecursiveExportProvider')]
     public function testShortenedRecursiveExport(array $value, string $expected, int $limit): void
     {
-        $this->assertSame($expected, (new Exporter($limit))->shortenedRecursiveExport($value));
+        $this->assertSame($expected, new Exporter($limit)->shortenedRecursiveExport($value));
     }
 
     public function testShortenedRecursiveOccurredRecursion(): void
