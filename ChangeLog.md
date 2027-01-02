@@ -2,7 +2,7 @@
 
 All notable changes are documented in this file using the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
-## [8.3.0] - 2026-MM-DD
+## [8.3.0] - 2027-01-02
 
 ### Added
 
@@ -81,7 +81,7 @@ All notable changes are documented in this file using the [Keep a CHANGELOG](htt
 
 * This component is no longer supported on PHP 8.2
 
-[8.3.0]: https://github.com/sebastianbergmann/exporter/compare/8.2.1...main
+[8.3.0]: https://github.com/sebastianbergmann/exporter/compare/8.2.1...8.3.0
 [8.2.1]: https://github.com/sebastianbergmann/exporter/compare/8.2.0...8.2.1
 [8.2.0]: https://github.com/sebastianbergmann/exporter/compare/8.1.1...8.2.0
 [8.1.1]: https://github.com/sebastianbergmann/exporter/compare/8.1.0...8.1.1
